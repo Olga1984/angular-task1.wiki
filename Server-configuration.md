@@ -7,4 +7,4 @@
 ## Get search results
 **Route**: /api/search?category={changedParam}  
 **Method**: GET  
-**Response**: http://localhost:3000/api/search?category=News
+**Response**: http://localhost:3000/api/search?category=News   or Taxes, Topics, Journals

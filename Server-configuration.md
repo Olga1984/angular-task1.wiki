@@ -4,7 +4,7 @@
 **ExampleRoute**: http://localhost:3000/api/documents/popular                 
 **Method**: GET  
 **Response**: [
-  {
+  {                                                       
     "id": 6,                                                        
     "popular": 10,                                                       
     "category": "News",

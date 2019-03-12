@@ -20,7 +20,7 @@ or Taxes, Topics, Journals
 **Method**: GET  
 **Response**: [
   {                                                       
-    "id": 21,
+    "id": 21,                                                                                
     "popular": 2,                                                                                              
     "category": "Taxes",                                                       
     "headline": "Taxes happend",                                                       

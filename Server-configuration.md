@@ -7,7 +7,7 @@
   
 ## Get search results
 **Route**: /api/search?category={changedParam}_page={canged}&_limit={changed}
-**ExampleRoute**:  http://localhost:3000/api/search?category=News_page=1&_limit=8
+**ExampleRoute**:  http://localhost:3000/api/search?category=News_page=1&_limit=8                         
 or Taxes, Topics, Journals  
 **Method**: GET  
 **Response**:

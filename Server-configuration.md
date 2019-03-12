@@ -1,8 +1,9 @@
 # Routes structure
 ## Get popular documents
-**Route**:/api/documents/popular 
+**Route**:/api/documents/popular                               
 **Method**: GET  
-**Response**: http://localhost:3000/api/documents/popular  
+**Response**: http://localhost:3000/api/documents/popular
+  
 ## Get search results
 **Route**: /api/search?category={changedParam}  
 **Method**: GET  

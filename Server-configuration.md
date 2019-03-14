@@ -2,7 +2,7 @@
 **Route**:/api/documents/popular
 will return 8 most popular documents
 
-ExampleRoute: http://localhost:3000/api/documents/popular                                                                                                                            Method: GET 
+ExampleRoute: http://localhost:3000/api/documents/popular                                                                                                                                                                                          Method: GET 
 Response: [                                                                                         
 {
       "id": 1,

@@ -38,9 +38,7 @@ Response:
       {                                                                              
         "id": 6,                                                                             
         "name": "Finance"                                                                       
-      }                                                                      
-    ]                                                                            
-  }                                                                                             
+      }]}                                                                                             
 ]                                                                                    
 
 ## Get search results                                                           

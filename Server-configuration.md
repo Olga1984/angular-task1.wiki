@@ -19,7 +19,7 @@ Response: [
 ## Get filters                                                              
 will return necessary group of filters                                                              
 
-**Route**:/api/filters?group=advertisment
+**Route**:/api/filters?group=advertisment                                                                
 **Route**:/api/filters?group=science                                                              
 Method: GET                                                        
 

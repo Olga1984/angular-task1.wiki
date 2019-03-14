@@ -6,9 +6,9 @@ will return 8 most popular documents
 ExampleRoute: http://localhost:3000/api/documents/popular                                                
                                                                                                                                                                                          Method: GET                                                               
 
-Response: [                                                                
-                                                                                       
-{
+Response: [                                                      
+ 
+{                                                                                                
       "id": 1,
       "filterId": 2,                                                              
       "popular": 1,                                                              

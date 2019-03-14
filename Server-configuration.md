@@ -19,10 +19,11 @@ Response: [
 ## Get filters                                                              
 will return necessary group of filters                                                              
 
-http://localhost:3000/api/filters?group=advertisment
-http://localhost:3000/api/filters?group=science
+**Route**:/api/filters?group=advertisment
+**Route**:/api/filters?group=science
 
-Method: GET
+Method: GET                                                        
+
 Response:
   {
     "group": "science",

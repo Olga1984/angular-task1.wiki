@@ -20,30 +20,30 @@ Response: [
 will return necessary group of filters                                                              
 
 **Route**:/api/filters?group=advertisment
-**Route**:/api/filters?group=science
-
+**Route**:/api/filters?group=science                                                              
 Method: GET                                                        
 
-Response:
-  {
-    "group": "science",
-    "values": [
-      {
-        "id": 4,
-        "name": "World"
-      },
-      {
-        "id": 5,
-        "name": "Tech"
-      },
-      {
-        "id": 6,
-        "name": "Finance"
-      }
-    ]
-  }
-]
-## Get search results
+Response:                                                           
+  {                                                           
+    "group": "science",                                                           
+    "values": [                                                           
+      {                                                                              
+        "id": 4,                                                           
+        "name": "World"                                                           
+      },                                                           
+      {                                                           
+        "id": 5,                                                           
+        "name": "Tech"                                                           
+      },                                                                            
+      {                                                                              
+        "id": 6,                                                                             
+        "name": "Finance"                                                                       
+      }                                                                      
+    ]                                                                            
+  }                                                                                             
+]                                                                                    
+
+## Get search results                                                           
 will return you search data (query is keys independent -> NEWS news News)
 
 http://localhost:3000/api/documents?search=Jou

@@ -4,7 +4,8 @@
 will return 8 most popular documents
 
 ExampleRoute: http://localhost:3000/api/documents/popular                                                
-                                                                                                                                                                                         Method: GET 
+                                                                                                                                                                                         Method: GET                                                               
+
 Response: [                                                                                         
 {
       "id": 1,

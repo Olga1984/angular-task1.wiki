@@ -14,8 +14,7 @@ Response: [
       "popular": 1,                                                              
       "headline": "Topics happend",                                                              
       "text": "Hello ipsum dolor sit news, consectet vel tortor aliquam eleifend. Sed non velit rhoncus quam volutpat gravida tincidunt nec lis neque commodo."                                                               
-
-    },                                                              
+},                                                              
 ]                                                              
 ## Get filters                                                              
 will return necessary group of filters                                                              

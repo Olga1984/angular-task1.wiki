@@ -69,8 +69,8 @@ will return you search data (query is keys independent -> NEWS news News)
 **Route**:/api/documents?search=news&filterId=3                                                          
 Method: **GET**                                                                                 
 
-```json
-Response: 
+Response:
+```json 
 [                                                               
     {                                                                                       
         "id": 5,                                                                                  
